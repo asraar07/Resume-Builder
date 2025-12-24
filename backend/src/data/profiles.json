@@ -1,0 +1,56 @@
+{
+  "SmaRyCVyG7Om9Bgid2JHJILmBiA2": {
+    "uid": "SmaRyCVyG7Om9Bgid2JHJILmBiA2",
+    "name": "Asraar Javeed",
+    "email": "asraar.aj07@gmail.com",
+    "phone": "+91-6005730747",
+    "location": "Srinagar",
+    "linkedin": "https://www.linkedin.com/in/asraar-javeed-021abd/",
+    "github": "https://github.com/asraar07",
+    "summary": "Results-driven Full Stack Developer specializing in the MERN (MongoDB, Express.js, React.js,\nNode.js) stack. Proficient in developing scalable, high-performance, and user-centric web\napplications. Experienced in leveraging AWS cloud services (S3, EC2, CloudFront, VPC, Athena,\nGlue, EventBridge, Route 53) for cloud-native applications. Passionate about Generative AI,\nRetrieval-Augmented Generation (RAG), and fine-tuning machine learning models for\nintelligent solutions",
+    "skills": [
+      "Javascript, Python, TypeScript, CSS, HTML5, Media Queries, React.js, Redux, Responsive Design, User Interface Design,Backend Development, Express.js, Integration, Node.js, Optimization,AWS Athena, AWS CloudFront, AWS EC2, AWS EventBridge, AWS Glue, AWS IAM, AWS Route 53, AWS S3, AWS VPC, CI/CD Pipelines, Docker, Kubernetes,Git, GitHub"
+    ],
+    "experience": [
+      {
+        "company": "Interface Technogies Pvt Ltd",
+        "position": "Software Engineer",
+        "dates": "10/2024 - 09/2025",
+        "bullets": [
+          "Developing and maintaining full-stack applications using React.js, Node.js, and MongoDB",
+          "Implementing AWS services (S3, EC2, CloudFront, VPC) to enhance application scalability and performance.",
+          "Optimizing front-end performance through React best practices and backend efficiency with Node.js."
+        ]
+      },
+      {
+        "company": "iQuasar Cyber",
+        "position": "Software Engineer",
+        "dates": "09/2023 - 04/2024",
+        "bullets": [
+          "Led the development of high-performance web applications using the MERN stack.",
+          "Implemented AWS Glue and EventBridge for efficient data processing and workflow automation.",
+          "Conducted unit testing and performance optimization, improving application speed by 35%."
+        ]
+      },
+      {
+        "company": "CtrlCampus",
+        "position": "Software Engineer",
+        "dates": "04/2023 - 08/2023",
+        "bullets": [
+          "Built and optimized data pipelines for performance analytics and visualization.",
+          "Architected and maintained efficient server-side APIs with Node.js and Express.js; the streamlined architecture is now utilized by 8 different product teams, enhancing overall system stability and user satisfaction ratings.",
+          "Built and optimized backend APIs using Node.js and Express.js, enhancing system stability"
+        ]
+      }
+    ],
+    "education": [
+      {
+        "institution": "Osmania University",
+        "degree": "Bachelors of Engineering",
+        "field": "Computer Science",
+        "graduationYear": "2023"
+      }
+    ],
+    "savedAt": "2025-12-22T20:31:16.197Z"
+  }
+}

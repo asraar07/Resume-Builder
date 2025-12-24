@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+/* ============================= */
+/* 📄 GLOBAL PDF SAFETY RULES    */
+/* ============================= */
+
+#resume-preview {
+  background: white;
+}
+
+/* ============================= */
+/* 🧱 SECTION-LEVEL CONTROL      */
+/* ============================= */
+
+.resume-section {
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+/* ============================= */
+/* 🏢 EXPERIENCE BLOCK CONTROL   */
+/* ============================= */
+
+/* Each company experience must stay together */
+.experience-block {
+  break-inside: avoid;
+  page-break-inside: avoid;
+  margin-bottom: 0.75rem;
+}
+
+/* Prevent bullet lists from breaking mid-way */
+.experience-block ul,
+.experience-block li {
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+/* ============================= */
+/* 📌 OPTIONAL PAGE CONTROL      */
+/* ============================= */
+
+/* Force new page manually (only if needed) */
+.page-break {
+  break-before: page;
+  page-break-before: always;
+}
+
+/* Explicit "do not split" utility */
+.page-break-avoid {
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
