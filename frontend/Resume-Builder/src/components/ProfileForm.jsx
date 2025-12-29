@@ -4,6 +4,7 @@ import axios from "axios";
 export default function ProfileForm({ user, onProfileSaved, initialData = null }) {
   const [loading, setLoading] = useState(false);
   const [currentlyWorking, setCurrentlyWorking] = useState(false);
+const API_BASE = "https://resume-builder-2-h06j.onrender.com";
 
   const [profile, setProfile] = useState(initialData || {
     name: "",
@@ -62,7 +63,7 @@ export default function ProfileForm({ user, onProfileSaved, initialData = null }
 
     setLoading(true);
     try {
-      await axios.post("/api/profile", {
+      await axios.post(`${API_BASE}/api/profile`, {
         uid: user.uid,
         ...profile,
       });

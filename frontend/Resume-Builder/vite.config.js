@@ -7,7 +7,8 @@ export default defineConfig({
   ],
   server: {
     proxy: {
-      '/api': 'http://localhost:4000',
+      '/api': 'https://resume-builder-2-h06j.onrender.com'
+,
     },
   },
 })

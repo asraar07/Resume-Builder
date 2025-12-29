@@ -9,6 +9,7 @@ export default function ResumeGenerator({ user, profile }) {
   const [loading, setLoading] = useState(false);
   const [template, setTemplate] = useState("classic");
   const [previewData, setPreviewData] = useState(null);
+const API_BASE = "https://resume-builder-2-h06j.onrender.com";
 
   const generateTailoredResume = async () => {
     if (!jobDescription.trim()) {
@@ -21,7 +22,7 @@ export default function ResumeGenerator({ user, profile }) {
       // Auto-generate a tailored summary using AI (falls back to stored summary)
       let aiSummary = profile.summary || "";
       try {
-        const sumRes = await axios.post(`/api/generate-summary`, { profile, jobDescription });
+        const sumRes = await axios.post(`${API_BASE}/api/generate-summary`, { profile, jobDescription });
         if (sumRes?.data?.summary) aiSummary = sumRes.data.summary.trim();
       } catch (sumErr) {
         console.warn('AI summary generation failed, using existing summary', sumErr);
@@ -63,7 +64,7 @@ ${edu.graduationYear ? `(${edu.graduationYear})` : ""}
   .join("\n") || ""}
 `;
 
-      const res = await axios.post("http://localhost:4000/api/generate", {
+      const res = await axios.post(`${API_BASE}/api/generate`, {
         resumeText: profileText,
         jobDescription,
       });

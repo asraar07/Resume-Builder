@@ -9,6 +9,7 @@ export default function Profile({ user, onLogout }) {
   const [profile, setProfile] = useState(null);
   const [loading, setLoading] = useState(true);
   const [editMode, setEditMode] = useState(false);
+const API_BASE = "https://resume-builder-2-h06j.onrender.com";
 
   useEffect(() => {
     loadProfile();
@@ -17,7 +18,7 @@ export default function Profile({ user, onLogout }) {
   const loadProfile = async () => {
     if (!user?.uid) return;
     try {
-      const res = await axios.get(`http://localhost:4000/api/profile/${user.uid}`);
+      const res = await axios.get(`${API_BASE}/api/profile/${user.uid}`);
       if (res.data) {
         setProfile(res.data);
       }
